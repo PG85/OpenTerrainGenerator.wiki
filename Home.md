@@ -1,6 +1,6 @@
 ![OTGwiki](https://vignette4.wikia.nocookie.net/terraincontrol/images/8/89/Wiki-wordmark.png/revision/latest?cb=20170507110926)
 # Welcome to the OpenTerrainGenerator wiki!
-Open Terrain Generator is an advanced, fully customizable world generation utility. Through its various configuration files it gives the user **control over almost every aspect of Minecraft's world generation**, allowing you to generate anything from floating islands to cave worlds _**with no knowledge of Java required**_. OTG is just an engine, to make use of its functions you **must** either install a World Preset (see Installing Worlds) or make your own custom World Preset (see Configuration below or in Navigation bar at the top). **OTG supports both Spigot (servers) and Forge (servers and single-player).**
+Open Terrain Generator is an advanced, fully customizable world generation utility. Through its various configuration files it gives the user **control over almost every aspect of Minecraft's world generation**, allowing you to generate anything from floating islands to cave worlds _**with no knowledge of Java required**_. OTG is just an engine, to make use of its functions you **must** either install a World Preset (see [Installing Worlds](https://github.com/PG85/OpenTerrainGenerator/wiki/Installing-Worlds)) or make your own custom World Preset (see Configuration below or in Navigation bar at the top). **OTG supports both Spigot (servers) and Forge (servers and single-player).**
 
 ### The main features include:
 
