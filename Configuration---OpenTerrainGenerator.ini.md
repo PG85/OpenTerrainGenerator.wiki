@@ -5,7 +5,8 @@ Located in the OpenTerrainGenerator/worlds folder this ini file has **control ov
 Biome and Custom Object/Structure config files by default contain help comments, settings mode determines how OTG will write these comments. The possible write modes are:  
 `WriteAll --- Write config files with help comments`  
 `WriteWithoutComments --- Write config files without help comments but keeping the sections names`  
-`WriteDisable --- Doesn't write to the config files, it only reads.`_**Doesn't auto-update the configs. Use with care!**_  
+`WriteDisable --- Doesn't write to the config files, it only reads.`  
+_**WriteDisable Does NOT auto-update the configs. Use with care!**_  
 Default: **WriteAll**  
 ## Log levels
 This is the level with which logs will be produced in the minecraft log files. Possible log levels:  
