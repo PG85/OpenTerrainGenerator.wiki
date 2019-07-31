@@ -43,7 +43,7 @@ Open Terrain Generator is an advanced, fully customizable world generation utili
 
 # Useful tools and resources
 ## Configuration:
-* OpenTerrainGenerator.ini
+* [OpenTerrainGenerator.ini](https://github.com/PG85/OpenTerrainGenerator/wiki/Configuration---OpenTerrainGenerator.ini)
 * WorldConfig.ini
 * Biome Configs
 * Bo3 Configs
