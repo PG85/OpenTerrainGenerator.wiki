@@ -4,8 +4,7 @@
 
 ### Download
 * [[Installing OTG]]
-* [[Installing Worlds]]  
-
+* [[Installing Worlds]]
 * [Downloads](//github.com/PG85/OpenTerrainGenerator/releases)  
 
 ----
