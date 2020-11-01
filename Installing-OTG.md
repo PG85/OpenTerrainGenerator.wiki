@@ -74,6 +74,6 @@ If you're running Sponge alongside a permissions plugin (like LuckPerms), then y
 * openterraingenerator.ui.create
   * Allows a player to create or delete a dimension using the GUI
 * openterraingenerator.ui.update
-* Allows a player to update world settings using the GUI
-  * openterraingenerator.ui.teleport
-* Allows a player to teleport between dimensions using the GUI
+  * Allows a player to update world settings using the GUI
+* openterraingenerator.ui.teleport
+  * Allows a player to teleport between dimensions using the GUI
