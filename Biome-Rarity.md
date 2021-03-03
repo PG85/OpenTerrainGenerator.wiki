@@ -1,6 +1,8 @@
 There are two separate ways of calculating biome rarity, and some differences between 1.12.2 and 1.16.5.
 
-BiomeRarity and IsleBiomeRarity are very different. IsleBiomeRarity is calculated as *nextInt((scale + 1) - biomeRarity) == 0*, where nextInt fetches a random integer between 0 and the number in parentheses. This means that with a biome rarity scale of 100 and a biome with rarity 100, nextInt() fetches a number between 0 and 1 (not including 1), giving IsleBiomeRarity 100 a 100% chance to spawn. An IsleBiomeRarity of 99 will result in *nextInt(101-99) == 0* where the possible values from nextInt are 0 and 1, meaning the chance of getting 0 is one in two, or 50%. This continues all the way down to 1, where the calculation is *nextInt(100) == 0* which gives the biome a 1/100 chance to spawn, or 1%.
+BiomeRarity and IsleBiomeRarity are very different. IsleBiomeRarity is calculated as *nextInt((scale + 1) - biomeRarity) == 0*, where nextInt fetches a random integer between 0 and the number in parentheses. As an example, nextInt(15) will give any number from 0, up to and including 14.
+
+This means that with a biome rarity scale of 100 and a biome with rarity 100, nextInt() fetches a number between 0 and 1 (not including 1), giving IsleBiomeRarity 100 a 100% chance to spawn. An IsleBiomeRarity of 99 will result in *nextInt(101-99) == 0* where the possible values from nextInt are 0 and 1, meaning the chance of getting 0 is one in two, or 50%. This continues all the way down to 1, where the calculation is *nextInt(100) == 0* which gives the biome a 1/100 chance to spawn, or 1%.
 
 This is unique to IsleBiomeRarity, and this is not how it works for normal BiomeRarity. Normal BiomeRarity is instead cumulative for the whole biome group. This is best illustrated with an example. Consider the following biome group:
 *BiomeGroup(0, 100, Forest, Plains, Desert)*
